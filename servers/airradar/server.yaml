@@ -1,0 +1,17 @@
+name: airradar
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - market-data
+    - stocks
+    - crypto
+    - remote
+about:
+  title: Air Radar
+  description: Market research for stocks, ETFs, currencies, commodities and crypto. Trends with the evidence behind them, insider trades, economic events and news. Read-only.
+  icon: https://raw.githubusercontent.com/liamcheah/airradar-plugin/main/assets/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://airradar.pro/api/developer/mcp
